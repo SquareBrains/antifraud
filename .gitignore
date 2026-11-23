@@ -1,0 +1,13 @@
+# Датасеты
+/data/raw/
+/data/processed/
+
+# Виртуальное окружение
+.venv/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+
+# Автоматические копии Jupyter
+.ipynb_checkpoints/
